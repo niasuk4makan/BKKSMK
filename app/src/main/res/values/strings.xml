@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BKK SMKN 6 SURAKARTA</string>
+    <string name="logo_desc">Logo BKK SMK Negeri 6 Surakarta</string>
+
+    <string name="nav_lowongan">Lowongan</string>
+    <string name="nav_berita">Berita</string>
+    <string name="nav_perusahaan">Perusahaan</string>
+
+    <string name="cari_lowongan">Cari Lowongan</string>
+    <string name="cari_berita">Cari Berita</string>
+    <string name="cari_perusahaan">Cari Perusahaan</string>
+
+    <string name="data_kosong">Data tidak ditemukan</string>
+    <string name="coba_lagi">Coba Lagi</string>
+
+    <string name="detail_lowongan">Detail Lowongan</string>
+    <string name="detail_berita">Detail Berita</string>
+    <string name="detail_perusahaan">Detail Perusahaan</string>
+    <string name="bagikan">Bagikan</string>
+    <string name="lowongan_dibuka">Lowongan yang dibuka</string>
+    <string name="lamar_lewat_bkk">Lamar lewat BKK</string>
+    <string name="link_gagal">Tidak dapat membuka tautan.</string>
+
+    <string name="terapkan">Terapkan</string>
+    <string name="reset">Reset</string>
+
+    <string name="ubah_tema">Ubah Tema</string>
+    <string name="cari_lokasi">Filter kota / lokasi...</string>
+    <string name="lokasi_saat_ini">Gunakan Lokasi Saat Ini</string>
+    <string name="reset_lokasi">Reset Filter Lokasi</string>
+    <string name="lokasi_aktif">Lokasi: %s</string>
+    <string name="izin_lokasi_ditolak">Izin lokasi ditolak. Anda tetap dapat mencari lokasi secara manual.</string>
+    <string name="gps_tidak_aktif">GPS tidak aktif. Menggunakan pencarian lokasi manual.</string>
+</resources>
